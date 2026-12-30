@@ -5,4 +5,4 @@ def line_total(quantity, unit_price):
 
 def invoice_total(lines):
     """Sum of (quantity, unit_price) lines, rounded to cents."""
-    return round(sum(line_total(q, p) for q, p in lines), 2)
+    return round(sum(line_total(q, p) for (q, p) in lines), 2)
