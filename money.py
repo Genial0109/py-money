@@ -1,4 +1,7 @@
-def line_total(quantity, unit_price):
+def line_total(
+    quantity,
+    unit_price,
+):
     """Price of one invoice line, rounded half up to whole cents."""
     return int(quantity * unit_price * 100) / 100
 
