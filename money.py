@@ -1,6 +1,6 @@
 def line_total(quantity, unit_price):
     """Price of one invoice line, rounded half up to whole cents."""
-    return int(quantity * unit_price * 100) / 100
+    return round(quantity * unit_price, 2)
 
 
 def invoice_total(lines):
