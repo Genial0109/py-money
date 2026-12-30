@@ -8,3 +8,5 @@ Part of a weekend side project. The main code is in `money.py` (`line_total` and
 pip install -r requirements.txt
 pytest -q
 ```
+
+![logo](docs/logo.png)
